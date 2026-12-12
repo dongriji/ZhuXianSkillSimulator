@@ -51,7 +51,7 @@
 			var dec = '';
 			var inc = '';
 			var opacity_open = 'style ="filter: Alpha(opacity=100);-moz-opacity:.1;opacity:1"';
-			var opacity_close = 'style ="filter: Alpha(opacity=50);-moz-opacity:.1;opacity:0.5"';
+			var opacity_close = 'style ="filter: Alpha(opacity=50);-moz-opacity:.1;opacity:0.7"';
 			for(var n in skill){
 				n = parseInt(n);
 				if(n==0) html +='<div name="skill_'+n+'" class="'+skillName[n]+'" style="display:block">';
@@ -398,7 +398,7 @@
 						data[n][i].add = 0;
 						key = 'skill_'+n+'_'+i;
 						
-						$('div[name='+name+'_'+n+']').find('div[key='+key+']').css('opacity','0.5');
+						$('div[name='+name+'_'+n+']').find('div[key='+key+']').css('opacity','0.7');
 						$('div[name='+name+'_'+n+']').find('div[key='+key+']').find('b').html('0');
 						$('span[name='+key+'_dec]').removeClass('dec');
 						$('span[name='+key+'_inc]').removeClass('inc');
@@ -425,7 +425,7 @@
 						data[n][i].add = 0;
 						
 						key = 'tianshu_'+n+'_'+i;
-						$('div[name='+name+'_'+n+']').find('div[key='+key+']').css('opacity','0.5');
+						$('div[name='+name+'_'+n+']').find('div[key='+key+']').css('opacity','0.7');
 						$('div[name='+name+'_'+n+']').find('div[key='+key+']').find('b').html('0');
 						$('span[name='+key+'_dec]').removeClass("dec");
 						$('span[name='+key+'_inc]').removeClass("inc");
@@ -861,7 +861,7 @@
 				}
 				key = name+'_'+n+'_'+d;
 				$('div[name='+name+'_'+n+']').find('div[key='+key+']').find('b').html('0');
-				$('div[name='+name+'_'+n+']').find('div[key='+key+']').css('opacity','0.5');
+				$('div[name='+name+'_'+n+']').find('div[key='+key+']').css('opacity','0.7');
 				$('span[name='+key+'_inc]').removeClass("inc");
 				$('span[name='+key+'_dec]').removeClass("dec");
 			}
@@ -918,7 +918,7 @@
 					data[n][d]['look'] = 0;
 				}
 				$('div[name='+name+'_'+n+']').find('div[key='+name+'_'+n+'_'+d+']').find('b').html('0');
-				$('div[name='+name+'_'+n+']').find('div[key='+name+'_'+n+'_'+d+']').css('opacity','0.5');		
+				$('div[name='+name+'_'+n+']').find('div[key='+name+'_'+n+'_'+d+']').css('opacity','0.7');		
 				// $('span[key='+name+'_'+n+'_'+d+']').css('display','none');
 				$('span[name='+name+'_'+n+'_'+d+'_dec]').removeClass("dec");
 				$('span[name='+name+'_'+n+'_'+d+'_inc]').removeClass("inc");

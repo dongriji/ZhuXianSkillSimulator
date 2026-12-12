@@ -1,0 +1,11 @@
+# 系统与编辑器杂项
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.lnk
+
+# 本地遗留的旧仓库克隆（不是项目内容）
+solid-disco/
+
+# 临时文件
+*.log

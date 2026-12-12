@@ -1222,6 +1222,7 @@ body{ background:url(../image/bg.jpg) no-repeat 50% 0px !important;}
 .yulong .yl12{ top:306px; left:112px;}
 .yulong .yl13{ top:275px; left:182px;}
 
+
 /* 英招王道定位 */
 .wangdao{padding:0; width:278px; height:434px; background:url(../image/yingzhao_wangdao.jpg) no-repeat;  position:relative;}
 .wangdao .wd{ position:absolute; width:52px; height:50px; text-align:center;}
@@ -1275,5 +1276,401 @@ body{ background:url(../image/bg.jpg) no-repeat 50% 0px !important;}
 .qianji .qj15{ top:340px; left:115px;}
 .qianji .qj16{ top:355px; left:35px;}
 .qianji .qj17{ top:355px; left:190px;}
+
+/* 惊岚技能定位 */
+.jinglan{ margin:0 auto; padding:0; width:278px; height:426px; background:url(../image/jinglan_skill_bg.jpg) no-repeat; position:relative;}
+.jinglan .jl{ position:absolute; width:52px; height:50px; text-align:center;}
+.jinglan .jl div{width:52px; height:45px; position:relative; padding-top:5px;}
+.jinglan .jl div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.jinglan .jl b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.jinglan .jl span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.jinglan .jl span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.jinglan .jl span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.jinglan .jl01{ top:20px; left:185px;}
+.jinglan .jl02{ top:75px; left:140px;}
+.jinglan .jl03{ top:110px; left:35px;}
+.jinglan .jl04{ top:220px; left:205px;}
+.jinglan .jl05{ top:245px; left:35px;}
+.jinglan .jl06{ top:325px; left:115px;}
+.jinglan .jl07{ top:355px; left:195px;}
+
+/* 惊岚黑火决定位 */
+.heihuojue{padding:0; width:278px; height:434px; background:url(../image/jinglan_heihuojue.jpg) no-repeat;  position:relative;}
+.heihuojue .hhj{ position:absolute; width:52px; height:50px; text-align:center;}
+.heihuojue .hhj div{width:52px; height:45px; position:relative; padding-top:5px;}
+.heihuojue .hhj div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.heihuojue .hhj b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.heihuojue .hhj span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.heihuojue .hhj span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.heihuojue .hhj span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.heihuojue .hhj01{ top:26px; left:112px;}
+.heihuojue .hhj02{ top:96px; left:42px;}
+.heihuojue .hhj03{ top:96px; left:112px;}
+.heihuojue .hhj04{ top:96px; left:182px;}
+.heihuojue .hhj05{ top:166px; left:42px;}
+.heihuojue .hhj06{ top:166px; left:112px;}
+.heihuojue .hhj07{ top:166px; left:182px;}
+.heihuojue .hhj08{ top:236px; left:42px;}
+.heihuojue .hhj09{ top:236px; left:112px;}
+.heihuojue .hhj10{ top:236px; left:182px;}
+.heihuojue .hhj11{ top:306px; left:42px;}
+.heihuojue .hhj12{ top:306px; left:182px;}
+
+/* 昭冥技能定位 */
+.zhaoming{ margin:0 auto; padding:0; width:278px; height:426px; background:url(../image/zhaoming_skill_bg.jpg) no-repeat; position:relative;}
+.zhaoming .zm{ position:absolute; width:52px; height:50px; text-align:center;}
+.zhaoming .zm div{width:52px; height:45px; position:relative; padding-top:5px;}
+.zhaoming .zm div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.zhaoming .zm b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.zhaoming .zm span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.zhaoming .zm span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.zhaoming .zm span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.zhaoming .zm01{ top:25px; left:75px;}
+.zhaoming .zm02{ top:60px; left:200px;}
+.zhaoming .zm03{ top:130px; left:135px;}
+.zhaoming .zm04{ top:190px; left:65px;}
+.zhaoming .zm05{ top:245px; left:195px;}
+.zhaoming .zm06{ top:300px; left:30px;}
+.zhaoming .zm07{ top:340px; left:150px;}
+
+/* 昭冥技能定位 */
+.zhaoming5{ margin:0 auto; padding:0; width:278px; height:426px; background:url(../image/zhaoming5_skill_bg.jpg) no-repeat; position:relative;}
+.zhaoming5 .zm{ position:absolute; width:52px; height:50px; text-align:center;}
+.zhaoming5 .zm div{width:52px; height:45px; position:relative; padding-top:5px;}
+.zhaoming5 .zm div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.zhaoming5 .zm b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.zhaoming5 .zm span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.zhaoming5 .zm span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.zhaoming5 .zm span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.zhaoming5 .zm01{ top:25px; left:160px;}
+.zhaoming5 .zm02{ top:60px; left:70px;}
+.zhaoming5 .zm03{ top:100px; left:200px;}
+.zhaoming5 .zm04{ top:160px; left:130px;}
+.zhaoming5 .zm05{ top:215px; left:70px;}
+.zhaoming5 .zm06{ top:260px; left:195px;}
+.zhaoming5 .zm07{ top:290px; left:120px;}
+.zhaoming5 .zm08{ top:320px; left:30px;}
+.zhaoming5 .zm09{ top:350px; left:150px;}
+
+/* 龙图定位 */
+.longtu{padding:0; width:278px; height:434px; background:url(../image/zhaoming_lt.jpg) no-repeat;  position:relative;}
+.longtu .lt{ position:absolute; width:52px; height:50px; text-align:center;}
+.longtu .lt div{width:52px; height:45px; position:relative; padding-top:5px;}
+.longtu .lt div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.longtu .lt b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.longtu .lt span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.longtu .lt span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.longtu .lt span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.longtu .lt01{ top:15px; left:15px;}
+.longtu .lt02{ top:95px; left:15px;}
+.longtu .lt03{ top:95px; left:80px;}
+.longtu .lt04{ top:95px; left:140px;}
+.longtu .lt05{ top:95px; left:210px;}
+.longtu .lt06{ top:170px; left:15px;}
+.longtu .lt07{ top:170px; left:80px;}
+.longtu .lt08{ top:170px; left:140px;}
+.longtu .lt09{ top:170px; left:210px;}
+.longtu .lt10{ top:250px; left:15px;}
+.longtu .lt11{ top:250px; left:210px;}
+.longtu .lt12{ top:330px; left:15px;}
+.longtu .lt13{ top:330px; left:80px;}
+.longtu .lt14{ top:330px; left:210px;}
+
+/* 洛书定位 */
+.luoshu{padding:0; width:278px; height:434px; background:url(../image/zhaoming_ls.jpg) no-repeat;  position:relative;}
+.luoshu .ls{ position:absolute; width:52px; height:50px; text-align:center;}
+.luoshu .ls div{width:52px; height:45px; position:relative; padding-top:5px;}
+.luoshu .ls div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.luoshu .ls b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.luoshu .ls span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.luoshu .ls span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.luoshu .ls span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.luoshu .ls01{ top:15px; left:15px;}
+.luoshu .ls02{ top:15px; left:210px;}
+.luoshu .ls03{ top:95px; left:15px;}
+.luoshu .ls04{ top:95px; left:210px;}
+.luoshu .ls05{ top:170px; left:15px;}
+.luoshu .ls06{ top:170px; left:210px;}
+.luoshu .ls07{ top:250px; left:15px;}
+.luoshu .ls08{ top:250px; left:210px;}
+.luoshu .ls09{ top:330px; left:15px;}
+.luoshu .ls10{ top:330px; left:112px;}
+.luoshu .ls11{ top:330px; left:210px;}
+
+/* 易数定位 */
+.yishu{padding:0; width:278px; height:434px; background:url(../image/zhaoming_ys.jpg) no-repeat;  position:relative;}
+.yishu .ys{ position:absolute; width:52px; height:50px; text-align:center;}
+.yishu .ys div{width:52px; height:45px; position:relative; padding-top:5px;}
+.yishu .ys div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.yishu .ys b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.yishu .ys span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.yishu .ys span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.yishu .ys span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.yishu .ys01{ top:15px; left:15px;}
+.yishu .ys02{ top:15px; left:80px;}
+.yishu .ys03{ top:15px; left:140px;}
+.yishu .ys04{ top:95px; left:15px;}
+.yishu .ys05{ top:95px; left:80px;}
+.yishu .ys06{ top:95px; left:140px;}
+.yishu .ys07{ top:170px; left:15px;}
+.yishu .ys08{ top:170px; left:140px;}
+.yishu .ys09{ top:250px; left:15px;}
+.yishu .ys10{ top:250px; left:80px;}
+.yishu .ys11{ top:250px; left:140px;}
+.yishu .ys12{ top:250px; left:210px;}
+.yishu .ys13{ top:330px; left:15px;}
+.yishu .ys14{ top:330px; left:80px;}
+.yishu .ys15{ top:330px; left:140px;}
+.yishu .ys16{ top:330px; left:210px;}
+
+/* 涅羽技能定位 */
+.nieyu{ margin:0 auto; padding:0; width:278px; height:426px; background:url(../image/nieyu_skill_bg.jpg) no-repeat; position:relative;}
+.nieyu .ny{ position:absolute; width:52px; height:50px; text-align:center;}
+.nieyu .ny div{width:52px; height:45px; position:relative; padding-top:5px;}
+.nieyu .ny div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.nieyu .ny b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.nieyu .ny span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.nieyu .ny span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.nieyu .ny span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.nieyu .ny01{ top:32px; left:25px;}
+.nieyu .ny02{ top:22px; left:210px;}
+.nieyu .ny03{ top:137px; left:115px;}
+.nieyu .ny04{ top:210px; left:162px;}
+.nieyu .ny05{ top:228px; left:77px;}
+.nieyu .ny06{ top:345px; left:117px;}
+.nieyu .ny07{ top:262px; left:212px;}
+
+/* 毒忌定位 */
+.duji{padding:0; width:278px; height:434px; background:url(../image/nieyu_dj.jpg) no-repeat;  position:relative;}
+.duji .dj{ position:absolute; width:52px; height:50px; text-align:center;}
+.duji .dj div{width:52px; height:45px; position:relative; padding-top:5px;}
+.duji .dj div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.duji .dj b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.duji .dj span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.duji .dj span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.duji .dj span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.duji .dj01{ top:20px; left:116px;}
+.duji .dj02{ top:65px; left:68px;}
+.duji .dj03{ top:65px; left:160px;}
+.duji .dj04{ top:125px; left:68px;}
+.duji .dj05{ top:125px; left:160px;}
+.duji .dj06{ top:180px; left:16px;}
+.duji .dj07{ top:180px; left:210px;}
+.duji .dj08{ top:267px; left:16px;}
+.duji .dj09{ top:267px; left:210px;}
+.duji .dj10{ top:360px; left:16px;}
+.duji .dj11{ top:360px; left:116px;}
+.duji .dj12{ top:360px; left:210px;}
+
+/* 凰影定位 */
+.huangying{padding:0; width:278px; height:434px; background:url(../image/nieyu_hy.jpg) no-repeat;  position:relative;}
+.huangying .hy{ position:absolute; width:52px; height:50px; text-align:center;}
+.huangying .hy div{width:52px; height:45px; position:relative; padding-top:5px;}
+.huangying .hy div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.huangying .hy b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.huangying .hy span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.huangying .hy span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.huangying .hy span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.huangying .hy01{ top:13px; left:18px;}
+.huangying .hy02{ top:13px; left:205px;}
+.huangying .hy03{ top:80px; left:18px;}
+.huangying .hy04{ top:80px; left:205px;}
+.huangying .hy05{ top:100px; left:112px;}
+.huangying .hy06{ top:145px; left:18px;}
+.huangying .hy07{ top:145px; left:205px;}
+.huangying .hy08{ top:160px; left:112px;}
+.huangying .hy09{ top:223px; left:112px;}
+.huangying .hy10{ top:287px; left:46px;}
+.huangying .hy11{ top:287px; left:112px;}
+.huangying .hy12{ top:287px; left:178px;}
+.huangying .hy13{ top:360px; left:8px;}
+.huangying .hy14{ top:360px; left:112px;}
+.huangying .hy15{ top:360px; left:215px;}
+
+
+
+/* 钺摧定位 */
+.yuecui{padding:0; width:278px; height:434px; background:url(../image/nieyu_yc.jpg) no-repeat;  position:relative;}
+.yuecui .yc{ position:absolute; width:52px; height:50px; text-align:center;}
+.yuecui .yc div{width:52px; height:45px; position:relative; padding-top:5px;}
+.yuecui .yc div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.yuecui .yc b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.yuecui .yc span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.yuecui .yc span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.yuecui .yc span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.yuecui .yc01{ top:0px; left:202px;}
+.yuecui .yc02{ top:20px; left:45px;}
+.yuecui .yc03{ top:35px; left:124px;}
+.yuecui .yc04{ top:90px; left:70px;}
+.yuecui .yc05{ top:90px; left:122px;}
+.yuecui .yc06{ top:135px; left:32px;}
+.yuecui .yc07{ top:135px; left:166px;}
+.yuecui .yc08{ top:192px; left:32px;}
+.yuecui .yc09{ top:192px; left:166px;}
+.yuecui .yc10{ top:249px; left:32px;}
+.yuecui .yc11{ top:249px; left:166px;}
+.yuecui .yc12{ top:300px; left:74px;}
+.yuecui .yc13{ top:300px; left:120px;}
+.yuecui .yc14{ top:365px; left:52px;}
+.yuecui .yc15{ top:355px; left:125px;}
+.yuecui .yc16{ top:389px; left:190px;}
+
+/* 百灵一重技能定位 */
+.bailing1{ margin:0 auto; padding:0; width:278px; height:426px; background:url(../image/bailing_skill_bg1.jpg) no-repeat; position:relative;}
+.bailing1 .bl{ position:absolute; width:52px; height:50px; text-align:center;}
+.bailing1 .bl div{width:52px; height:45px; position:relative; padding-top:5px;}
+.bailing1 .bl div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.bailing1 .bl b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.bailing1 .bl span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.bailing1 .bl span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.bailing1 .bl span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.bailing1 .bl01{ top:51px; left:179px;}
+.bailing1 .bl02{ top:103px; left:45px;}
+.bailing1 .bl03{ top:147px; left:129px;}
+.bailing1 .bl04{ top:172px; left:222px;}
+.bailing1 .bl05{ top:236px; left:76px;}
+.bailing1 .bl06{ top:340px; left:32px;}
+.bailing1 .bl07{ top:320px; left:145px;}
+
+/* 百灵二重技能定位 */
+.bailing2{ margin:0 auto; padding:0; width:278px; height:426px; background:url(../image/bailing_skill_bg2.jpg) no-repeat; position:relative;}
+.bailing2 .bl{ position:absolute; width:52px; height:50px; text-align:center;}
+.bailing2 .bl div{width:52px; height:45px; position:relative; padding-top:5px;}
+.bailing2 .bl div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.bailing2 .bl b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.bailing2 .bl span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.bailing2 .bl span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.bailing2 .bl span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.bailing2 .bl01{ top:51px; left:179px;}
+.bailing2 .bl02{ top:103px; left:45px;}
+.bailing2 .bl03{ top:147px; left:129px;}
+.bailing2 .bl04{ top:172px; left:222px;}
+.bailing2 .bl05{ top:236px; left:76px;}
+.bailing2 .bl06{ top:340px; left:32px;}
+.bailing2 .bl07{ top:320px; left:145px;}
+
+/* 百灵三重技能定位 */
+.bailing3{ margin:0 auto; padding:0; width:278px; height:426px; background:url(../image/bailing_skill_bg3.jpg) no-repeat; position:relative;}
+.bailing3 .bl{ position:absolute; width:52px; height:50px; text-align:center;}
+.bailing3 .bl div{width:52px; height:45px; position:relative; padding-top:5px;}
+.bailing3 .bl div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.bailing3 .bl b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.bailing3 .bl span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.bailing3 .bl span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.bailing3 .bl span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.bailing3 .bl01{ top:51px; left:179px;}
+.bailing3 .bl02{ top:103px; left:45px;}
+.bailing3 .bl03{ top:147px; left:129px;}
+.bailing3 .bl04{ top:172px; left:222px;}
+.bailing3 .bl05{ top:236px; left:76px;}
+.bailing3 .bl06{ top:340px; left:32px;}
+.bailing3 .bl07{ top:320px; left:145px;}
+
+/* 百灵四重技能定位 */
+.bailing4{ margin:0 auto; padding:0; width:278px; height:426px; background:url(../image/bailing_skill_bg4.jpg) no-repeat; position:relative;}
+.bailing4 .bl{ position:absolute; width:52px; height:50px; text-align:center;}
+.bailing4 .bl div{width:52px; height:45px; position:relative; padding-top:5px;}
+.bailing4 .bl div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.bailing4 .bl b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.bailing4 .bl span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.bailing4 .bl span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.bailing4 .bl span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.bailing4 .bl01{ top:51px; left:179px;}
+.bailing4 .bl02{ top:103px; left:45px;}
+.bailing4 .bl03{ top:147px; left:129px;}
+.bailing4 .bl04{ top:172px; left:222px;}
+.bailing4 .bl05{ top:236px; left:76px;}
+.bailing4 .bl06{ top:340px; left:32px;}
+.bailing4 .bl07{ top:320px; left:145px;}
+
+/* 百灵五重技能定位 */
+.bailing5{ margin:0 auto; padding:0; width:278px; height:426px; background:url(../image/bailing_skill_bg5.jpg) no-repeat; position:relative;}
+.bailing5 .bl{ position:absolute; width:52px; height:50px; text-align:center;}
+.bailing5 .bl div{width:52px; height:45px; position:relative; padding-top:5px;}
+.bailing5 .bl div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.bailing5 .bl b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.bailing5 .bl span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.bailing5 .bl span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.bailing5 .bl span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.bailing5 .bl01{ top:51px; left:179px;}
+.bailing5 .bl02{ top:103px; left:45px;}
+.bailing5 .bl03{ top:147px; left:129px;}
+.bailing5 .bl04{ top:172px; left:222px;}
+.bailing5 .bl05{ top:236px; left:76px;}
+.bailing5 .bl06{ top:340px; left:32px;}
+.bailing5 .bl07{ top:320px; left:145px;}
+
+/* 百灵瑶芳定位 */
+.yaofang{padding:0; width:278px; height:434px; background:url(../image/bailing_yaofang.jpg) no-repeat;  position:relative;}
+.yaofang .yf{ position:absolute; width:52px; height:50px; text-align:center;}
+.yaofang .yf div{width:52px; height:45px; position:relative; padding-top:5px;}
+.yaofang .yf div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.yaofang .yf b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.yaofang .yf span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.yaofang .yf span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.yaofang .yf span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.yaofang .yf01{ top:35px; left:173px;}
+.yaofang .yf02{ top:75px; left:120px;}
+.yaofang .yf03{ top:116px; left:72px;}
+.yaofang .yf04{ top:162px; left:34px;}
+.yaofang .yf05{ top:98px; left:198px;}
+.yaofang .yf06{ top:152px; left:166px;}
+.yaofang .yf07{ top:200px; left:128px;}
+.yaofang .yf08{ top:251px; left:82px;}
+.yaofang .yf09{ top:302px; left:46px;}
+.yaofang .yf10{ top:258px; left:150px;}
+.yaofang .yf11{ top:318px; left:137px;}
+.yaofang .yf12{ top:364px; left:86px;}
+
+/* 百灵琼音定位 */
+.qiongyin{padding:0; width:278px; height:434px; background:url(../image/bailing_qiongyin.jpg) no-repeat;  position:relative;}
+.qiongyin .qy{ position:absolute; width:52px; height:50px; text-align:center;}
+.qiongyin .qy div{width:52px; height:45px; position:relative; padding-top:5px;}
+.qiongyin .qy div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.qiongyin .qy b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.qiongyin .qy span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.qiongyin .qy span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.qiongyin .qy span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.qiongyin .qy01{ top:46px; left:182px;}
+.qiongyin .qy02{ top:62px; left:121px;}
+.qiongyin .qy03{ top:80px; left:65px;}
+.qiongyin .qy04{ top:116px; left:17px;}
+.qiongyin .qy05{ top:150px; left:65px;}
+.qiongyin .qy06{ top:156px; left:122px;}
+.qiongyin .qy07{ top:164px; left:183px;}
+.qiongyin .qy08{ top:220px; left:202px;}
+.qiongyin .qy09{ top:240px; left:144px;}
+.qiongyin .qy10{ top:250px; left:85px;}
+.qiongyin .qy11{ top:265px; left:27px;}
+.qiongyin .qy12{ top:320px; left:17px;}
+.qiongyin .qy13{ top:330px; left:76px;}
+.qiongyin .qy14{ top:340px; left:134px;}
+.qiongyin .qy15{ top:350px; left:190px;}
+
+/* 百灵玉灵定位 */
+.yuling{padding:0; width:278px; height:434px; background:url(../image/bailing_yuling.jpg) no-repeat;  position:relative;}
+.yuling .yl{ position:absolute; width:52px; height:50px; text-align:center;}
+.yuling .yl div{width:52px; height:45px; position:relative; padding-top:5px;}
+.yuling .yl div img{ border:1px solid #726a72; padding:1px; background:#000; border-radius:3px;-moz-border-radius:3px;-webkit-border-radius:3px;}
+.yuling .yl b{position:absolute; right:31px; top:27px; color:#fff; font-size:13px; text-shadow: 0 1px black, 1px 0 black, -1px 0 black, 0 -1px black;}
+.yuling .yl span{position:absolute; display:block; cursor:pointer; overflow:hidden;}
+.yuling .yl span.dec{width:10px; height:10px; background:url(../image/dec.jpg) no-repeat; left:3px; bottom:3px;}
+.yuling .yl span.inc{width:10px; height:10px; background:url(../image/inc.jpg) no-repeat; right:3px; bottom:3px;}
+.yuling .yl01{ top:20px; left:202px;}
+.yuling .yl02{ top:30px; left:150px;}
+.yuling .yl03{ top:65px; left:100px;}
+.yuling .yl04{ top:80px; left:202px;}
+.yuling .yl05{ top:120px; left:90px;}
+.yuling .yl06{ top:135px; left:175px;}
+.yuling .yl07{ top:160px; left:20px;}
+.yuling .yl08{ top:180px; left:75px;}
+.yuling .yl09{ top:190px; left:138px;}
+.yuling .yl10{ top:200px; left:210px;}
+.yuling .yl11{ top:236px; left:85px;}
+.yuling .yl12{ top:270px; left:206px;}
+.yuling .yl13{ top:298px; left:80px;}
+.yuling .yl14{ top:312px; left:132px;}
+.yuling .yl15{ top:350px; left:45px;}
+.yuling .yl16{ top:360px; left:190px;}
 
 #game-logo{ display:none;}
